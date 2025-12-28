@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avion</title>
+  <link rel="icon" href="assets/icons/logo.ico">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="container header__top">
+
+    
+    <div class="header__search">
+      <img src="assets/icons/Search.png" alt="Search">
+    </div>
+
+    <h1 class="header__logo">Avion</h1>
+
+    <div class="header__icons">
+      <img src="assets/icons/Shopping--cart.png" alt="Shopping--cart">
+      <img src="assets/icons/User--avatar.png" alt="Account">
+    </div>
+  </div>
+
+  <hr class="header__line">
+
+  <nav class="nav">
+    <ul class="nav__list">
+      <li><a href="#products">Горшки для растений</a></li>
+      <li><a href="#products">Керамика</a></li>
+      <li><a href="#products">Столы</a></li>
+      <li><a href="#products">Стулья</a></li>
+      <li><a href="#products">Кухонная утварь</a></li>
+      <li><a href="#products">Посуда</a></li>
+      <li><a href="#products">Столовые приборы</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section id="hero" class="hero">
+  <div class="container hero__content">
+    <div class="hero__text">
+      <h2>Новая эра экологичной мебели</h2>
+      <p>
+        Мы создаём современную мебель, используя природные материалы, минималистичный дизайн и эстетичный подход к цифровому представлению коллекций.
+      </p>
+      <a href="#products" class="button">Посмотреть коллекцию</a>
+    </div>
+
+    <div class="hero__image">
+      <img src="assets/img/chair1.png" alt="The Dandy Chair">
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="features">
+  <div class="container">
+    <h2 class="section-title section-title--center">
+      Почему выбирают наш бренд
+    </h2>
+
+    <ul class="features__list">
+      <li class="feature">
+        <img src="assets/icons/Delivery.png">
+        <h3>Доставка на следующий день</h3>
+        <p>Сделайте заказ до 15:00 и получите его уже завтра.</p>
+      </li>
+
+      <li class="feature">
+        <img src="assets/icons/Sprout.png">
+        <h3>Переработанная упаковка</h3>
+        <p>Мы используем 100% переработанные материалы, уменьшая экологический след.</p>
+      </li>
+
+      <li class="feature">
+        <img src="assets/icons/Checkmark--outline.png">
+        <h3>Лучшие цены</h3>
+        <p>Сочетание высокого качества и доступной стоимости.</p>
+      </li>
+
+      <li class="feature">
+        <img src="assets/icons/Purchase.png">
+        <h3>Работа мастеров</h3>
+        <p>Каждое изделие создаётся вручную профессиональными ремесленниками.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+<section id="products" class="products">
+  <div class="container">
+    <h2 class="section-title">Новая коллекция керамики</h2>
+
+    <div class="products__grid">
+      <article class="card">
+        <img src="assets/img/chair1.png">
+        <h3>Стул «Dandy»</h3>
+        <p>£250</p>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/vase.png">
+        <h3>Набор ваз «Rustic»</h3>
+        <p>£155</p>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/vase.png">
+        <h3>Ваза «Silky»</h3>
+        <p>£125</p>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/chandelier.png">
+        <h3>Лампа «Lucy»</h3>
+        <p>£399</p>
+      </article>
+    </div>
+
+    <a href="#popular" class="button button--center">Посмотреть популярные товары</a>
+  </div>
+</section>
+
+<!-- ================= POPULAR ================= -->
+<section id="popular" class="popular">
+  <div class="container">
+    <h2 class="section-title">Популярные товары</h2>
+
+    <div class="popular__grid">
+      <article class="card">
+        <img src="assets/img/Large.png">
+        <h3>Диван «Poplar»</h3>
+        <p>£980</p>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/chair1.png">
+        <h3>The Dandy chair</h3>
+        <p>£250</p>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/chair2.png">
+        <h3>Диван «Poplar»</h3>
+        <p>£980</p>
+      </article>
+    </div>
+
+    <a href="#newsletter" class="button button--center">Подписаться на новости</a>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section id="newsletter" class="newsletter">
+  <div class="container newsletter__content">
+    <h2>Присоединяйтесь и получайте бонусы</h2>
+    <p>
+      Подпишитесь на рассылку и получайте эксклюзивные предложения, скидки и информацию о новых коллекциях.
+    </p>
+
+    <form class="newsletter__form">
+      <input type="email" placeholder="your@email.com">
+      <button class="button">Подписаться</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="about">
+  <div class="container about__content">
+    <div>
+      <h2>От лондонской студии до мирового бренда</h2>
+      <p>
+        Когда мы создавали Avion, наша идея была простой: сделать качественную мебель доступной широкому кругу людей. 
+        Сегодня продукция Avion продаётся более чем в 400 магазинах по всему миру.
+      </p>
+    </div>
+
+    <img src="assets/img/Right_image_sofa_bottom.png">
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer id="footer" class="footer">
+
+  <!-- FOOTER TOP -->
+  <div class="container footer__top">
+    <div>
+      <h3>Меню</h3>
+      <ul>
+        <li><a href="#hero">Новинки</a></li>
+        <li><a href="#popular">Хиты продаж</a></li>
+        <li><a href="#products">Недавно просмотренные</a></li>
+        <li><a href="#popular">Популярное</a></li>
+        <li><a href="#products">Все товары</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Категории</h3>
+      <ul>
+        <li><a href="#products">Керамика</a></li>
+        <li><a href="#products">Мебель</a></li>
+        <li><a href="#products">Декор</a></li>
+        <li><a href="#products">Горшки</a></li>
+        <li><a href="#products">Стулья</a></li>
+        <li><a href="#products">Посуда</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>О компании</h3>
+      <ul>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#footer">Контакты</a></li>
+        <li><a href="#features">Преимущества</a></li>
+        <li><a href="#newsletter">Подписка</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Подписка</h3>
+      <input type="email" placeholder="your@email.com">
+    </div>
+  </div>
+
+  <!-- FOOTER BOTTOM -->
+  <hr class="footer__line">
+
+  <div class="container footer__bottom">
+    <p>Copyright 2022 Avion LTD</p>
+
+    <div class="footer__icons">
+      <img src="assets/icons/Logo--linkedin.png">
+      <!-- <img src="assets/icons/Logo--instagram.png">
+      <img src="assets/icons/Logo--facebook.png"> -->
+      <img src="assets/icons/Logo--pinterest.png">
+      <img src="assets/icons/Logo--linkedin.png">
+      <!-- <img src="assets/icons/Logo--twitter.png"> -->
+    </div>
+  </div>
+
+</footer>
+
+</body>
+</html>
